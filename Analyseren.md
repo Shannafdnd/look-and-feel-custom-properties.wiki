@@ -1,0 +1,2 @@
+Ik heb goed gekeken naar de code van mijn deel van de living styleguid, en ook naar de code van de nav en de body zelf.
+Ik heb gevonden dat er voor de nav javascript werd gebruikt, terwijl dit niet perse hoefde, en ik heb dit veranderd. In plaats van buttons zijn de secties nu hrefs. https://github.com/Shannafdnd/look-and-feel-custom-properties/blob/77286a4efa6e22dc5fefc0ae5a3a1be3a7335d68/index.html#L15-L26 
